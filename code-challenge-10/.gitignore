@@ -1,0 +1,3 @@
+dist/
+full-run.ndjson
+node_modules

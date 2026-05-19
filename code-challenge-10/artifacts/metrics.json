@@ -1,0 +1,38 @@
+{
+  "datasetSummary": {
+    "totalClaims": 2000,
+    "totalFraudClaims": 200,
+    "totalLegitimateClaims": 1800,
+    "uniqueMembers": 500,
+    "uniqueProviders": 50,
+    "fraudBreakdown": {
+      "duplicate_claim": 30,
+      "rapid_resubmission": 30,
+      "upcoding": 30,
+      "unbundling": 25,
+      "phantom_billing": 25,
+      "weekend_anomaly": 20,
+      "diagnosis_procedure_mismatch": 20,
+      "amount_clustering": 20
+    }
+  },
+  "processedClaims": 2000,
+  "flaggedClaims": 204,
+  "precision": 0.9804,
+  "recall": 1,
+  "falsePositiveRate": 0.0022,
+  "averageRiskScore": 1.847,
+  "averageFlaggedRiskScore": 18.1078,
+  "confusionMatrix": {
+    "truePositives": 200,
+    "falsePositives": 4,
+    "trueNegatives": 1796,
+    "falseNegatives": 0
+  },
+  "targets": {
+    "minimumRecall": 0.7,
+    "maximumFalsePositiveRate": 0.2,
+    "recallMet": true,
+    "falsePositiveRateMet": true
+  }
+}
